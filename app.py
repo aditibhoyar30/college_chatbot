@@ -5,6 +5,12 @@ from nltk.tokenize import word_tokenize
 from nltk.stem import PorterStemmer
 from nltk.corpus import stopwords
 
+# ✅ Ensure 'stopwords' are available even on Render (cloud deployment)
+try:
+    nltk.data.find('corpora/stopwords')
+except LookupError:
+    nltk.download('stopwords')
+
 app = Flask(__name__)
 
 stemmer = PorterStemmer()
