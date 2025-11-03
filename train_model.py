@@ -8,10 +8,25 @@ from nltk.tokenize import word_tokenize
 from nltk.stem import PorterStemmer
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.naive_bayes import MultinomialNB
+import os
 
-nltk.download('punkt')
-nltk.download('stopwords')
+# --- Ensure NLTK downloads to a writable directory ---
+nltk_data_dir = os.path.join(os.getcwd(), 'nltk_data')
+os.makedirs(nltk_data_dir, exist_ok=True)
+nltk.data.path.append(nltk_data_dir)
 
+# --- Download required NLTK resources if not present ---
+try:
+    nltk.data.find('tokenizers/punkt')
+except LookupError:
+    nltk.download('punkt', download_dir=nltk_data_dir)
+
+try:
+    nltk.data.find('corpora/stopwords')
+except LookupError:
+    nltk.download('stopwords', download_dir=nltk_data_dir)
+
+# --- Continue your normal code ---
 stemmer = PorterStemmer()
 stop_words = set(stopwords.words('english'))
 
