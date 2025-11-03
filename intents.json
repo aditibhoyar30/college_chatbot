@@ -1,0 +1,34 @@
+{
+  "intents": [
+    {
+      "tag": "admission",
+      "patterns": ["How can I apply for admission?", "Admission process", "How to take admission?"],
+      "responses": ["You can apply for admission through the college portal at www.yccenag.edu/admissions."]
+    },
+    {
+      "tag": "courses",
+      "patterns": ["What courses are available?", "Show me the departments", "Courses offered"],
+      "responses": ["We offer B.Tech, M.Tech, and Ph.D. programs in Computer Science, IT, and Electronics."]
+    },
+    {
+      "tag": "faculty",
+      "patterns": ["Who is the HOD of CSE?", "Faculty details", "Computer department staff"],
+      "responses": ["Dr. Aditi Bhoyar is the Head of the CSE Department. Faculty info is available on the college website."]
+    },
+    {
+      "tag": "hostel",
+      "patterns": ["Is hostel available?", "Do you have hostel facility?", "Hostel details"],
+      "responses": ["Yes, separate hostel facilities are available for boys and girls with Wi-Fi and mess services."]
+    },
+    {
+      "tag": "events",
+      "patterns": ["Upcoming events", "Cultural fest", "Seminar schedule"],
+      "responses": ["Our next cultural fest is in December. Keep an eye on the notice board for updates!"]
+    },
+    {
+      "tag": "default",
+      "patterns": [""],
+      "responses": ["Sorry, I didn’t understand that. Please try rephrasing your question."]
+    }
+  ]
+}
